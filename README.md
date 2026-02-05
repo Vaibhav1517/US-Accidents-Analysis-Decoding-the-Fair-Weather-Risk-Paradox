@@ -22,7 +22,7 @@ Dallas, TX
 Insight: Urban density correlates strongly with accident frequency, but not necessarily severity. The top 20 cities account for a disproportionate amount of total national accidents.
 
 2. 📉 Data Quality & Bias
-Infrastructure Bias: We analyzed boolean infrastructure flags (e.g., Bump, Roundabout, Traffic_Calming). Over 99% of these values were 'False', indicating that accidents near these specific road features are statistically rare in this dataset. Including them in predictive models would introduce sparsity and bias.
+Infrastructure Bias: I analyzed boolean infrastructure flags (e.g., Bump, Roundabout, Traffic_Calming). Over 99% of these values were 'False', indicating that accidents near these specific road features are statistically rare in this dataset. Including them in predictive models would introduce sparsity and bias.
 
 Redundant Features: Columns like Country (100% 'US') and Turning_Loop (0% variance) were identified as noise and removed.
 
